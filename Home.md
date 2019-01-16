@@ -1,4 +1,13 @@
-# How to setup tomcat with wovnjava
+# How to setup wovnjava
+1. install mvn and java8 or later
+2. git clone
+3. you can run the following commands
+  - mvn test    # run tests
+  - mvn install # make jar file
+
+
+
+# How to setup Tomcat with wovnjava
 1. make `pom.xml` as the following
 ```
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -114,8 +123,9 @@
 4. lunch Tomcat by `mvn tomcat7:run`
 5. you can see `http://localhost:8080/`
 
-# How to release wovnjava
 
+
+# How to release wovnjava
 1. merge to master branch
 2. change version in pom.xml and commit
 3. download `wovnjava-jar-x.x.x.zip` from CircleCI Artifacts
