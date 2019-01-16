@@ -2,10 +2,11 @@
 1. install mvn and java8 or later
 2. git clone
 3. you can run the following commands
-  - mvn test    # run tests
-  - mvn install # make jar file
-
-
+```
+mvn test    # run tests
+mvn install # make jar file
+mvn clean   # delete compiled files
+``` 
 
 # How to setup Tomcat with wovnjava
 1. make `pom.xml` as the following
