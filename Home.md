@@ -1,5 +1,5 @@
 # How to develop wovnjava
-1. install mvn and java8 or later
+1. install mvn and java8 or later (you can use OpenJDK too)
 2. git clone
 3. you can run the following commands
 ```
