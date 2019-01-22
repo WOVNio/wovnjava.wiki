@@ -125,12 +125,12 @@ mvn clean   # delete compiled files
 5. you can see `http://localhost:8080/`
 
 
-
 # How to release wovnjava
-1. merge to master branch
-2. change version in pom.xml and commit
-3. download `wovnjava-jar-x.x.x.zip` from CircleCI Artifacts
-4. upload `wovnjava-jar-x.x.x.zip` to Github on releases page
-5. wait about 10 minutes. because compiling take time by jitpack
-6. confirm working well with new version on your java project
-7. announce release at developer cahnel and tell to cs members
+1. Merge changes to master branch
+2. Change version in pom.xml and Settings.java
+3. Go to https://github.com/WOVNio/wovnjava/releases and "Draft a new release"
+4. Enter information for tag version (example `0.4.1`), release title and description
+6. You do not need to upload any files. Click "Publish Release"
+5. Wait about 10 minutes while jitpack compiles the release, then check it at https://jitpack.io/#WOVNio/wovnjava
+6. Confirm that the new version is working well with your local java project
+7. Announce release at developer channel and notify CS members
