@@ -98,7 +98,7 @@ mvn clean   # delete compiled files
 	</init-param>
 	<init-param>
 	  <param-name>supportedLangs</param-name>
-    <param-value>ar,bg,zh-CHS,zh-CHT,da,nl,en,fi,fr,de,el,he,id,it,ja,ko,ms,my,ne,no,pl,pt,ru,es,sv,th,hi,tr,uk,vi</param-value>
+    <param-value>ar,bg,zh-CHS,zh-CHT,da,nl,en,fi,fr,de,el,he,id,it,ja,ko,ms,my,ne,no,pl,pt,ru,es,sv,th,hi,tr,uk,vi,tl</param-value>
 	</init-param>
   </filter>
 
